@@ -1,0 +1,19 @@
+[general]
+name=River Cross-Section Survey
+qgisMinimumVersion=3.30
+qgisMaximumVersion=3.99
+description=Khảo sát, tính toán thủy chuẩn 5 bước và xuất mặt cắt sông sang HEC-RAS, MIKE 11, SHP/DXF
+version=1.1.0
+author=Luong Thuong Dat
+email=luongthuongdat@example.com
+about=Công cụ hỗ trợ khảo sát mặt cắt sông theo quy trình 5 bước: tự động phát sinh tuyến mặt cắt vuông góc tim sông, tính cao độ thủy chuẩn (HI = BM + BS, Elev = HI - FS), kiểm tra sai số khép tuyến tại mốc BM, tính diện tích ướt A, chu vi ướt P, bán kính thủy lực R, vẽ biểu đồ mặt cắt kèm mực nước/vết lũ và xuất dữ liệu sang HEC-RAS (.sdf/.g01), MIKE 11 (.txt), CSV, lớp 3D (PointZ/LineStringZ) để lưu Shapefile hoặc DXF.
+tracker=https://github.com/thuongdat/GiaLai/issues
+repository=https://github.com/thuongdat/GiaLai
+homepage=https://github.com/thuongdat/GiaLai
+category=Vector
+icon=icon.png
+tags=river,cross section,survey,leveling,hydrology,hec-ras,mike 11,thủy văn,mặt cắt
+experimental=False
+deprecated=False
+changelog=1.1.0 - Tạo tuyến mặt cắt vuông góc tim sông; bán kính thủy lực R; xuất HEC-RAS (.sdf, .g01), MIKE 11 (.txt); lớp 3D PointZ và LineStringZ.
+    1.0.0 - Phiên bản đầu: tính thủy chuẩn, sai số khép tuyến, biểu đồ mặt cắt, xuất CSV và lớp điểm 3D.
